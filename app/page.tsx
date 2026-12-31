@@ -49,8 +49,8 @@ export default function Home() {
             <div className="w-full overflow-hidden whitespace-nowrap py-2">
               <h1 className="inline-block animate-infinite-scroll min-w-max">
                 <b className="text-red-500 animate-ping mr-1">Announcement!</b>{" "}
-                7th One Day Rapid Open Chess Tournament on 30th November 2025!
-                Classical And Blitz coming in December!
+                1st SBCT Amravati International Open FIDE Rapid Rating Chess
+                Tournament 2027 on 7th February 2027! Registrations open now!
               </h1>
             </div>
           </div>
